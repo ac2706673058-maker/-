@@ -1,0 +1,61 @@
+北极 · 冰封王国 | ARCTIC · KINGDOM OF ICE（自然纪录短片）
+
+在地球的最北端，有一片会呼吸的海洋。冬天，它冻结成接近两个澳大利亚大小的冰原；夏天，冰原在阳光下碎裂、退去。这部纪录短片跟随北极熊、海象、麝牛、驯鹿与弓头鲸，穿过极夜与极光，走进一个正在消融的冰封王国。
+
+Where the ocean breathes: a short Arctic wildlife documentary about polar bears, walruses, muskoxen, caribou and bowhead whales, the polar night and its auroras, and a kingdom of ice that is melting.
+
+章节 Chapters
+0:00 序幕 · 会呼吸的海洋
+0:33 北极在哪里
+0:54 第一章 · 冰原之王
+1:33 冰洞旁的守候
+2:05 第二章 · 冰缘生灵
+2:33 麝牛
+2:49 驯鹿
+2:59 弓头鲸
+3:13 北极群像
+3:23 第三章 · 极夜之光
+3:38 极光
+4:09 第四章 · 消融
+4:19 海冰四十五年
+4:49 格陵兰冰盖
+5:05 尾声
+5:19 片尾字幕
+
+素材与署名 Credits
+野生动物摄影 · iNaturalist（照片链接 inaturalist.org/photos/编号）：
+• Alex Brown (@agbrown) CC BY: 552525170, 552431892
+• Andrea Battisti (@andrebatt) CC BY: 435436603
+• Andy Wallace (@andy819) CC0 1.0: 291777993
+• Anna Stalcup (@anna22) CC0 1.0: 526819506
+• Barry Stewart (@moonmoths) CC BY: 711147508
+• Charlotte Kirchner (@charlottekirchner) CC BY: 540923842
+• EstebanMH (@estebanmh) CC BY: 724703106
+• Fábio Olmos (@fabio_olmos) CC BY: 296373190, 296373141, 296372712
+• Ian Adams (@iadams) CC BY: 743300872
+• J Straka (@jstraka) CC BY: 35085101
+• Jason Birch (@jasonbirch891) CC BY: 423250045
+• Jay Pruett (@greenjay6) CC BY: 196595198
+• Johnathan Campbell (@jcamp2311) CC BY: 716486864
+• Mikael Nyman (@mikaelnyman) CC BY: 98259615
+• Mike Gooley (@mpgooley) CC0 1.0: 629627458
+• Morten Ross (@morten) CC BY: 314972573, 123092749, 314800777, 314800637, 314800538, 123092768
+• Rachel Crane (@rachelonthereef) CC BY: 695107329
+• Rajan Rao (@rajanrao) CC BY: 699215459
+• steve b (@stevestevens) CC0 1.0: 560773792, 560773919, 560773489
+• Vsevolod Rudyi (@ruseva) CC BY: 681478469, 681467168
+• Григорий Потапов (@grigoriypotapov) CC BY: 379243032
+• Сергей Крыленко (@krylenkoserg) CC BY: 119534505
+CC BY 许可（具体版本以各照片页面为准）https://creativecommons.org/licenses/by/4.0/ · CC0 https://creativecommons.org/publicdomain/zero/1.0/
+照片均经裁切、缩放、推拉摇移、调色，并加入颗粒与文字。
+
+航拍与极光影像：NASA（公有领域）— Operation IceBridge（Goddard）、ARCSIX（Langley，摄像 Gary Banziger）、"Measuring Sea Ice at the Peak of Melt"、"Flying Over a Greening Arctic Tundra"；极光摄影 NASA/Joy Ng、NASA/Chris Pirner。未使用 NASA 视频原声。
+国际空间站照片：ISS046-E-15599、ISS072-E-188141、ISS072-E-451060 — Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center.
+海冰数据：NOAA/NSIDC Sea Ice Concentration CDR v4（Meier et al., 2021, doi:10.7265/efmz-2t65）；底图 Natural Earth（公有领域）。
+数据卡：Durner et al. 2011（9天·687公里）；George et al. 1999（弓头鲸年龄）；Rantanen et al. 2022（北极升温约4倍）；NASA GRACE/GRACE-FO（格陵兰冰量损失）。
+旁白：Kokoro TTS 合成语音（Apache-2.0）。配乐与音效为本片原创（FluidSynth + MuseScore General 音色库，MIT）。
+字体：Noto Sans/Serif CJK、Inter（SIL OFL 1.1）。
+
+本片以 CC BY 4.0 许可发布。NASA 素材的使用不代表 NASA 对本片的认可。
+
+#北极 #纪录片 #北极熊 #极光 #大自然

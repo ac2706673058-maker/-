@@ -1,0 +1,10 @@
+# intermediate files (sources, renders, stems): rebuilt by scripts/build_all.sh
+work/*
+!work/meta/
+work/meta/*
+!work/meta/photo_picks.json
+!work/meta/seaice_extent.json
+# large deliverables are shared outside git
+output/*.mp4
+output/*.wav
+__pycache__/
