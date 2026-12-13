@@ -45,7 +45,7 @@ bash scripts/build_all.sh         # build from sources already in work/raw
 
 You need Python 3 with numpy, scipy, opencv-python, Pillow, h5py, pyshp, soundfile, pyloudnorm, mido, pypinyin and
 sherpa-onnx, plus ffmpeg (libx264), fluidsynth with the MuseScore General SoundFont, and the Noto CJK and Inter fonts.
-Intermediate files go to `work/` (ignored by git, about 5 GB). `work/meta/photo_picks.json` (photo choices with
+Intermediate files go to `work/` (ignored by git; up to about 10 GB with all intermediate renders). `work/meta/photo_picks.json` (photo choices with
 licences) and `work/meta/seaice_extent.json` (sea-ice extents) are kept in git because the credits and the data
 graphic depend on them.
 
